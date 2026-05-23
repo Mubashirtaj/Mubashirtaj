@@ -49,9 +49,3 @@ Follow these steps to spin up the project locally.
 - Docker & Docker Compose installed
 - PostgreSQL & Redis running instance (or use Docker)
 
-### Installation & Environment Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
